@@ -29,8 +29,6 @@ Stridey combines step tracking with nature-based photo quests, encouraging users
 
 ## Screenshots
 
-## Screenshots
-
 ### Home Screen
 ![Home Screen](screenshots/home.png)
 
